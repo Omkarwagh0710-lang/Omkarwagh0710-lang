@@ -34,9 +34,9 @@ I'm a passionate and enthusiastic Java Developer Fresher interested in building 
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=omkarwagh0710-lang&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?omkarwagh0710-lang&layout=compact&theme=tokyonight)
 
 ---
 
@@ -44,7 +44,7 @@ I'm a passionate and enthusiastic Java Developer Fresher interested in building 
 
 - **GitHub:** https://github.com/YOUR_GITHUB_USERNAME
 - **LinkedIn:** Add your LinkedIn profile URL
-- **Email:** Add your professional email
+- **wagho8027@gmail.com:** Add your professional email
 
 ---
 
